@@ -10,6 +10,7 @@ Nudge ("we", "our", or "the App") is a meeting intelligence application for macO
 
 ### Audio & Transcription Data
 - The App captures audio from your device's microphone during meetings
+- For headphone-based meetings, the App uses Screen Recording permission to capture system audio (via macOS ScreenCaptureKit)
 - Audio is processed using cloud-based speech recognition and AI services
 - Transcripts are stored locally on your device
 

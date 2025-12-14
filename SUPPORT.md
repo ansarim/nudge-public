@@ -18,7 +18,9 @@ We typically respond within 24-48 hours on business days.
 A: Launch the app, grant microphone permissions when prompted, and click "Start Meeting" when you're ready to begin capturing.
 
 **Q: What permissions does Nudge need?**
-A: Nudge requires microphone access to capture meeting audio. You can grant this in System Settings > Privacy & Security > Microphone.
+A: Nudge requires:
+- **Microphone** - to capture meeting audio. Grant in System Settings > Privacy & Security > Microphone.
+- **Screen Recording** - to capture system audio for headphone-based meetings. Grant in System Settings > Privacy & Security > Screen Recording.
 
 ### Features
 
